@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+<title>SambaChat Office</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html,body{
+  width:100%;
+  height:100%;
+  overflow:hidden;
+  background:#ffffff;
+  font-family:system-ui;
+}
+
+iframe{
+  width:100vw;
+  height:100vh;
+  border:none;
+  display:block;
+}
+
+/* منع الضغط يمين */
+body{
+  -webkit-user-select:none;
+  -ms-user-select:none;
+  user-select:none;
+}
+</style>
+</head>
+
+<body oncontextmenu="return false">
+
+<iframe 
+  src="https://sambachatoffice.lovable.app"
+  allow="fullscreen"
+  loading="eager">
+</iframe>
+
+<script>
+// تعطيل F12
+document.onkeydown = function(e) {
+  if (e.keyCode == 123) {
+    return false;
+  }
+  if (e.ctrlKey && e.shiftKey && e.keyCode == 73) {
+    return false;
+  }
+};
+</script>
+
+</body>
+</html>
